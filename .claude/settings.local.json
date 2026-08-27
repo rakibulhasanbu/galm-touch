@@ -20,7 +20,9 @@
       "Bash(curl -s -o /dev/null -w \"sign-in: %{http_code}\\\\n\" http://localhost:3001/auth/sign-in)",
       "Bash(curl -s -o /dev/null -w \"sign-up: %{http_code}\\\\n\" http://localhost:3001/auth/sign-up)",
       "Bash(pnpm add *)",
-      "Bash(curl *)"
+      "Bash(curl *)",
+      "Bash(pnpm install *)",
+      "Bash(echo \"EXIT:$?\")"
     ]
   }
 }
